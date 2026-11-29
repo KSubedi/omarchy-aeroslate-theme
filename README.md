@@ -24,6 +24,16 @@ and softly squared corners.
 |---|---|
 | ![Cosmic](screenshots/windows-cosmic.png) | ![Glass lenses](screenshots/windows-glass-lenses.png) |
 
+### Omarchy menu (Super + Space)
+
+![The Omarchy menu as a glass panel](screenshots/menu.png)
+
+### On-screen display
+
+![Brightness OSD over terminals](screenshots/osd.png)
+
+### Desktop and backgrounds
+
 ![Empty desktop with the glassy bar](screenshots/desktop.jpg)
 
 ![The four backgrounds](screenshots/backgrounds.jpg)
@@ -94,7 +104,9 @@ and the matching terminal setting.
 
 They are real captures of the theme on a 2880×1800 laptop panel at 2× scale,
 with Omarchy's stock border width and gaps, stock bar widgets, and both extras
-above switched on.
+above switched on. The menu and OSD shots come from my own desktop, where those two
+plugins carry extra glass styling (a sheen and a blurred backdrop) that is not
+part of this theme yet, so the stock ones will look a little plainer.
 
 ## Make it yours
 
